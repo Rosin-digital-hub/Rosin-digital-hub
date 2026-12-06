@@ -1,47 +1,855 @@
+
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Rosin Talla - Rosin Digital Hub</title>
-<style>
-body{margin:0;font-family:Arial,sans-serif;background:#fff5f7;color:#333;text-align:center}
-header{background:linear-gradient(135deg,#ff4d6d,#ff8fa3);color:white;padding:40px 20px}
-header h1{font-size:32px;margin:0}
-header p{font-size:17px}
-.btn{display:inline-block;background:white;color:#ff4d6d;padding:12px 25px;border-radius:30px;text-decoration:none;font-weight:bold;margin-top:15px}
-section{padding:30px 20px}
-.card{background:white;border-radius:15px;box-shadow:0 4px 15px rgba(0,0,0,0.1);padding:20px;margin:15px auto;max-width:400px}
-.card h3{color:#ff4d6d}
-.whatsapp{display:inline-block;background:#25D366;color:white;padding:14px 25px;border-radius:30px;text-decoration:none;font-weight:bold;font-size:18px;margin:20px 0}
-footer{background:#333;color:white;padding:20px;font-size:14px}
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta name="theme-color" content="#0A1931">
+  <meta name="description" content="ROSIN DIGITAL HUB : une plateforme dédiée aux langues, à la technologie, à la création numérique, à l'intelligence artificielle et à la formation.">
+
+  <title>ROSIN DIGITAL HUB | Apprendre, créer et innover</title>
+
+  <style>
+    :root {
+      --navy: #0A1931;
+      --navy-light: #142B49;
+      --gold: #D4AF7A;
+      --ivory: #FFFEF8;
+      --white: #FFFFFF;
+      --text: #243247;
+      --muted: #697586;
+      --border: #E8DDC5;
+      --shadow: 0 12px 35px rgba(10, 25, 49, .08);
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 85px;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: var(--ivory);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    a {
+      text-decoration: none;
+    }
+
+    button {
+      font: inherit;
+    }
+
+    /* NAVIGATION */
+
+    header {
+      background: var(--navy);
+      color: var(--white);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 3px 15px rgba(0,0,0,.12);
+    }
+
+    .navbar {
+      max-width: 1200px;
+      margin: auto;
+      padding: 15px 22px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .logo {
+      font-size: 21px;
+      font-weight: 900;
+      letter-spacing: 1px;
+      color: white;
+      white-space: nowrap;
+    }
+
+    .logo span {
+      color: var(--gold);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 22px;
+    }
+
+    .nav-links a {
+      color: white;
+      font-size: 13px;
+      transition: .3s;
+    }
+
+    .nav-links a:hover {
+      color: var(--gold);
+    }
+
+    .nav-contact {
+      background: var(--gold);
+      color: var(--navy) !important;
+      padding: 10px 17px;
+      border-radius: 25px;
+      font-weight: bold;
+    }
+
+    .menu-toggle {
+      display: none;
+      border: 1px solid var(--gold);
+      background: transparent;
+      color: white;
+      padding: 7px 12px;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+
+    /* ACCUEIL */
+
+    .hero {
+      background:
+        radial-gradient(circle at 85% 20%, rgba(212,175,122,.16), transparent 30%),
+        linear-gradient(135deg, var(--navy), var(--navy-light));
+      color: white;
+      padding: 95px 22px 85px;
+      text-align: center;
+    }
+
+    .hero-content {
+      max-width: 850px;
+      margin: auto;
+    }
+
+    .hero-label {
+      display: inline-block;
+      border: 1px solid rgba(212,175,122,.55);
+      color: var(--gold);
+      padding: 7px 17px;
+      border-radius: 30px;
+      font-size: 12px;
+      letter-spacing: 2px;
+      margin-bottom: 23px;
+    }
+
+    .hero h1 {
+      font-size: clamp(34px, 6vw, 58px);
+      line-height: 1.15;
+      margin-bottom: 20px;
+    }
+
+    .hero h1 span {
+      color: var(--gold);
+    }
+
+    .hero p {
+      max-width: 680px;
+      margin: 0 auto 30px;
+      color: #E4E8EF;
+      font-size: 16px;
+      line-height: 1.8;
+    }
+
+    .hero-buttons {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 14px 24px;
+      border-radius: 30px;
+      font-size: 14px;
+      font-weight: bold;
+      transition: .3s;
+    }
+
+    .btn-gold {
+      background: var(--gold);
+      color: var(--navy);
+    }
+
+    .btn-outline {
+      border: 1px solid var(--gold);
+      color: white;
+    }
+
+    .btn:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 8px 20px rgba(0,0,0,.15);
+    }
+
+    /* SECTION GENERALE */
+
+    .section {
+      max-width: 1200px;
+      margin: auto;
+      padding: 75px 22px;
+    }
+
+    .section-heading {
+      text-align: center;
+      max-width: 700px;
+      margin: 0 auto 38px;
+    }
+
+    .section-heading .small-title {
+      color: #A17C49;
+      font-weight: bold;
+      font-size: 12px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+    }
+
+    .section-heading h2 {
+      color: var(--navy);
+      font-size: clamp(26px, 4vw, 36px);
+      margin: 10px 0;
+    }
+
+    .section-heading p {
+      color: var(--muted);
+      font-size: 15px;
+    }
+
+    /* PRESENTATION */
+
+    .intro {
+      background: white;
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 30px;
+      display: grid;
+      grid-template-columns: 1.2fr .8fr;
+      gap: 30px;
+      align-items: center;
+      box-shadow: var(--shadow);
+    }
+
+    .intro h2 {
+      color: var(--navy);
+      font-size: 25px;
+      margin-bottom: 12px;
+    }
+
+    .intro p {
+      color: var(--muted);
+      font-size: 15px;
+    }
+
+    .intro-highlight {
+      background: var(--navy);
+      color: white;
+      padding: 25px;
+      border-radius: 16px;
+      text-align: center;
+    }
+
+    .intro-highlight strong {
+      display: block;
+      color: var(--gold);
+      font-size: 38px;
+      margin-bottom: 5px;
+    }
+
+    /* LES SIX ESPACES */
+
+    .spaces {
+      background: #F8F5ED;
+    }
+
+    .spaces-inner {
+      max-width: 1200px;
+      margin: auto;
+      padding: 75px 22px;
+    }
+
+    .spaces-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .space-card {
+      background: white;
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 27px 22px;
+      box-shadow: 0 5px 18px rgba(10,25,49,.04);
+      transition: .3s;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+    }
+
+    .space-card:hover {
+      transform: translateY(-6px);
+      box-shadow: var(--shadow);
+      border-color: var(--gold);
+    }
+
+    .space-icon {
+      width: 55px;
+      height: 55px;
+      display: grid;
+      place-items: center;
+      background: #F8F3E9;
+      border-radius: 14px;
+      font-size: 27px;
+      margin-bottom: 17px;
+    }
+
+    .space-card h3 {
+      color: var(--navy);
+      font-size: 19px;
+      margin-bottom: 9px;
+    }
+
+    .space-card p {
+      color: var(--muted);
+      font-size: 14px;
+      margin-bottom: 18px;
+      flex-grow: 1;
+    }
+
+    .space-card a {
+      color: #98703F;
+      font-size: 13px;
+      font-weight: bold;
+    }
+
+    .space-card a:hover {
+      text-decoration: underline;
+    }
+
+    /* DETAIL DES ESPACES */
+
+    .details-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 18px;
+    }
+
+    .detail-item {
+      background: white;
+      border: 1px solid var(--border);
+      border-radius: 15px;
+      padding: 23px;
+    }
+
+    .detail-item h3 {
+      color: var(--navy);
+      margin-bottom: 8px;
+      font-size: 17px;
+    }
+
+    .detail-item p {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .detail-item .status {
+      display: inline-block;
+      margin-top: 13px;
+      color: #8B673A;
+      background: #F8F1E5;
+      padding: 5px 10px;
+      border-radius: 20px;
+      font-size: 11px;
+      font-weight: bold;
+    }
+
+    /* CONTACT */
+
+    .contact-section {
+      background: var(--navy);
+      color: white;
+      text-align: center;
+      padding: 70px 22px;
+    }
+
+    .contact-section h2 {
+      color: var(--gold);
+      font-size: 30px;
+      margin-bottom: 12px;
+    }
+
+    .contact-section p {
+      color: #E4E8EF;
+      max-width: 600px;
+      margin: 0 auto 25px;
+      font-size: 15px;
+    }
+
+    .contact-buttons {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .btn-whatsapp {
+      background: #25D366;
+      color: white;
+    }
+
+    /* PIED DE PAGE */
+
+    footer {
+      background: #071326;
+      color: #D4AF7A;
+      padding: 27px 20px;
+      text-align: center;
+      font-size: 13px;
+      line-height: 1.9;
+    }
+
+    footer strong {
+      font-size: 17px;
+    }
+
+    footer a {
+      color: white;
+    }
+
+    /* RESPONSIVE */
+
+    @media (max-width: 850px) {
+      .menu-toggle {
+        display: block;
+      }
+
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background: var(--navy);
+        padding: 20px;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 17px;
+        border-top: 1px solid rgba(212,175,122,.3);
+      }
+
+      .nav-links.active {
+        display: flex;
+      }
+
+      .nav-links a {
+        text-align: center;
+        padding: 8px;
+      }
+
+      .spaces-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .intro {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 520px) {
+      .navbar {
+        padding: 14px 15px;
+      }
+
+      .logo {
+        font-size: 17px;
+      }
+
+      .hero {
+        padding: 70px 18px;
+      }
+
+      .hero p {
+        font-size: 14px;
+      }
+
+      .spaces-grid,
+      .details-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .section,
+      .spaces-inner {
+        padding: 55px 17px;
+      }
+
+      .intro {
+        padding: 22px;
+      }
+
+      .btn {
+        width: 100%;
+        max-width: 290px;
+        text-align: center;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      * {
+        transition: none !important;
+      }
+    }
+  </style>
 </head>
+
 <body>
-<header>
-<h1>🌸 Rosin Talla 🌸</h1>
-<h2>Rosin Digital Hub</h2>
-<p>Création de contenu • Aide Digitale • Boutique en ligne</p>
-<a class="btn" href="#services">Voir mes services 👇</a>
-</header>
 
-<section id="services">
-<h2>✨ Mes Services</h2>
-<div class="card"><h3>📱 Création de Contenu</h3><p>Vidéos, photos, TikTok, Reels, affiches pour ton business.</p></div>
-<div class="card"><h3>💻 Aide Digitale</h3><p>Je t'aide à créer ton compte, ta page, ton WhatsApp Business.</p></div>
-<div class="card"><h3>🛍️ Boutique en ligne</h3><p>Produits de beauté, accessoires, et plus encore.</p></div>
-</section>
+  <!-- NAVIGATION -->
+  <header>
+    <nav class="navbar">
+      <a href="#accueil" class="logo">
+        ROSIN <span>DIGITAL HUB</span>
+      </a>
 
-<section>
-<h2>📞 Contacte-moi</h2>
-<p>Écris-moi sur WhatsApp, je réponds vite !</p>
-<a class="whatsapp" href="https://wa.me/237000000000">💬 WhatsApp Moi</a>
-<p><b>Douala, Cameroun 🇨🇲</b></p>
-</section>
+      <button
+        class="menu-toggle"
+        id="menuToggle"
+        aria-label="Ouvrir le menu"
+        aria-expanded="false"
+        aria-controls="navLinks">
+        ☰ Menu
+      </button>
 
-<footer>
-© 2026 Rosin Talla - Rosin Digital Hub<br>
-Fait avec ❤️ à Douala
-</footer>
+      <div class="nav-links" id="navLinks">
+        <a href="#accueil">Accueil</a>
+        <a href="#apropos">À propos</a>
+        <a href="#espaces">Nos espaces</a>
+        <a href="#contact" class="nav-contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ACCUEIL -->
+    <section class="hero" id="accueil">
+      <div class="hero-content">
+
+        <span class="hero-label">BIENVENUE SUR NOTRE PLATEFORME</span>
+
+        <h1>
+          Bienvenue chez<br>
+          <span>ROSIN DIGITAL HUB</span>
+        </h1>
+
+        <p>
+          Apprendre, créer, comprendre et innover.
+          Découvrez un univers numérique consacré aux langues,
+          à la technologie, à la créativité et au développement
+          des compétences.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="#espaces" class="btn btn-gold">
+            Découvrir nos espaces
+          </a>
+
+          <a href="#apropos" class="btn btn-outline">
+            En savoir plus
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- PRESENTATION -->
+    <section class="section" id="apropos">
+
+      <div class="intro">
+
+        <div>
+          <h2>Un univers numérique, plusieurs possibilités.</h2>
+
+          <p>
+            ROSIN DIGITAL HUB est une plateforme qui rassemble
+            plusieurs domaines d'apprentissage et de création
+            numérique au même endroit.
+            <br><br>
+            Notre ambition est de faciliter l'accès au savoir,
+            d'encourager la créativité et d'accompagner chacun
+            dans le développement de ses compétences.
+          </p>
+        </div>
+
+        <div class="intro-highlight">
+          <strong>06</strong>
+          <span>Espaces pour apprendre, créer et progresser</span>
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- NOS SIX ESPACES -->
+    <section class="spaces" id="espaces">
+
+      <div class="spaces-inner">
+
+        <div class="section-heading">
+          <span class="small-title">Explorez notre univers</span>
+          <h2>Nos six espaces</h2>
+          <p>
+            Chaque espace possède sa propre mission.
+            Choisissez votre domaine et découvrez les possibilités.
+          </p>
+        </div>
+
+        <div class="spaces-grid">
+
+          <article class="space-card">
+            <div class="space-icon">🇩🇪</div>
+            <h3>Rosin Languages</h3>
+            <p>
+              Apprentissage de l'allemand et de l'anglais,
+              leçons, vocabulaire, grammaire, exercices
+              et préparation aux examens.
+            </p>
+            <a href="#languages">Découvrir cet espace →</a>
+          </article>
+
+          <article class="space-card">
+            <div class="space-icon">💻</div>
+            <h3>Rosin Tech</h3>
+            <p>
+              Informatique, programmation, développement web,
+              réseaux informatiques et découverte
+              de la cybersécurité.
+            </p>
+            <a href="#tech">Découvrir cet espace →</a>
+          </article>
+
+          <article class="space-card">
+            <div class="space-icon">🎨</div>
+            <h3>Rosin Creative</h3>
+            <p>
+              Création graphique, affiches, logos,
+              identité visuelle, communication
+              et projets créatifs.
+            </p>
+            <a href="#creative">Découvrir cet espace →</a>
+          </article>
+
+          <article class="space-card">
+            <div class="space-icon">🤖</div>
+            <h3>Rosin AI</h3>
+            <p>
+              Intelligence artificielle, assistance
+              à la rédaction, explications pédagogiques
+              et accompagnement dans les apprentissages.
+            </p>
+            <a href="#ai">Découvrir cet espace →</a>
+          </article>
+
+          <article class="space-card">
+            <div class="space-icon">📝</div>
+            <h3>Quiz & Examens</h3>
+            <p>
+              Exercices interactifs, questionnaires,
+              évaluations, entraînements et suivi
+              des connaissances.
+            </p>
+            <a href="#quiz">Découvrir cet espace →</a>
+          </article>
+
+          <article class="space-card">
+            <div class="space-icon">🌐</div>
+            <h3>Services numériques</h3>
+            <p>
+              Création de CV, mise en forme de documents,
+              conception de sites web et accompagnement
+              dans les projets numériques.
+            </p>
+            <a href="#services">Découvrir cet espace →</a>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- PRESENTATION DETAILLEE DES ESPACES -->
+    <section class="section" id="decouvrir">
+
+      <div class="section-heading">
+        <span class="small-title">Notre vision</span>
+        <h2>Découvrez nos domaines</h2>
+        <p>
+          Les espaces seront développés progressivement
+          avec leurs propres contenus et fonctionnalités.
+        </p>
+      </div>
+
+      <div class="details-grid">
+
+        <article class="detail-item" id="languages">
+          <h3>🇩🇪 Rosin Languages</h3>
+          <p>
+            Des parcours d'apprentissage pour progresser
+            en allemand et en anglais, du niveau débutant
+            aux niveaux avancés.
+          </p>
+          <span class="status">Développement progressif</span>
+        </article>
+
+        <article class="detail-item" id="tech">
+          <h3>💻 Rosin Tech</h3>
+          <p>
+            Un espace consacré à l'informatique,
+            au développement, aux réseaux et aux
+            compétences technologiques.
+          </p>
+          <span class="status">Développement progressif</span>
+        </article>
+
+        <article class="detail-item" id="creative">
+          <h3>🎨 Rosin Creative</h3>
+          <p>
+            Un espace dédié à la conception visuelle,
+            aux créations graphiques et à la communication
+            numérique.
+          </p>
+          <span class="status">Développement progressif</span>
+        </article>
+
+        <article class="detail-item" id="ai">
+          <h3>🤖 Rosin AI</h3>
+          <p>
+            Un espace d'assistance intelligente pour
+            apprendre, rédiger, comprendre et explorer
+            les possibilités de l'intelligence artificielle.
+          </p>
+          <span class="status">Développement progressif</span>
+        </article>
+
+        <article class="detail-item" id="quiz">
+          <h3>📝 Quiz & Examens</h3>
+          <p>
+            Des tests, exercices et évaluations pour
+            s'entraîner, vérifier ses connaissances
+            et suivre ses progrès.
+          </p>
+          <span class="status">Développement progressif</span>
+        </article>
+
+        <article class="detail-item" id="services">
+          <h3>🌐 Services numériques</h3>
+          <p>
+            Des prestations numériques : CV,
+            documents professionnels, conception
+            de sites web et créations personnalisées.
+          </p>
+          <span class="status">Développement progressif</span>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact-section" id="contact">
+
+      <h2>Restons en contact</h2>
+
+      <p>
+        Une question, un projet ou besoin d'informations
+        sur ROSIN DIGITAL HUB ?
+        Contactez-nous directement.
+      </p>
+
+      <div class="contact-buttons">
+
+        <a
+          class="btn btn-whatsapp"
+          href="https://wa.me/237695374966"
+          target="_blank"
+          rel="noopener noreferrer">
+          WhatsApp : 695 37 49 66
+        </a>
+
+        <a
+          class="btn btn-gold"
+          href="https://wa.me/237676803206"
+          target="_blank"
+          rel="noopener noreferrer">
+          WhatsApp : 676 80 32 06
+        </a>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- PIED DE PAGE -->
+  <footer>
+
+    <strong>ROSIN DIGITAL HUB</strong>
+
+    <p>
+      Apprendre • Créer • Innover
+    </p>
+
+    <p>
+      Une plateforme numérique créée par Rosin.
+    </p>
+
+    <p>
+      Douala, Cameroun
+    </p>
+
+    <p>
+      © <span id="year">2026</span> ROSIN DIGITAL HUB.
+      Tous droits réservés.
+    </p>
+
+  </footer>
+
+  <script>
+    // Menu mobile
+    const menuToggle = document.getElementById("menuToggle");
+    const navLinks = document.getElementById("navLinks");
+
+    menuToggle.addEventListener("click", function () {
+      const isOpen = navLinks.classList.toggle("active");
+
+      menuToggle.setAttribute("aria-expanded", isOpen);
+      menuToggle.textContent = isOpen ? "✕ Fermer" : "☰ Menu";
+    });
+
+    // Fermer le menu après avoir choisi une rubrique
+    document.querySelectorAll(".nav-links a").forEach(function (link) {
+      link.addEventListener("click", function () {
+        navLinks.classList.remove("active");
+        menuToggle.setAttribute("aria-expanded", "false");
+        menuToggle.textContent = "☰ Menu";
+      });
+    });
+
+    // Année automatique
+    document.getElementById("year").textContent =
+      new Date().getFullYear();
+  </script>
+
 </body>
-</html>
+        </html>
+  
