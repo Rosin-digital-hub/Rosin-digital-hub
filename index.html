@@ -2,492 +2,436 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="ROSIN DIGITAL HUB : documents professionnels, graphisme, musique personnalisée, formations et solutions numériques.">
-  <title>Nos services | ROSIN DIGITAL HUB</title>
-  <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="ROSIN DIGITAL HUB : formations, technologie, création graphique, intelligence artificielle et services numériques.">
+    <meta name="theme-color" content="#edf4ff">
+
+    <title>ROSIN DIGITAL HUB | Votre univers digital</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
 </head>
 
 <body>
 
-<header class="header">
-  <div class="navbar">
-    <a href="index.html" class="logo">
-      <span class="logo-mark">RH</span>
-      <span>ROSIN DIGITAL HUB</span>
-    </a>
+    <!-- DECORATIONS D'ARRIERE-PLAN -->
+    <div class="ambient ambient-one"></div>
+    <div class="ambient ambient-two"></div>
+    <div class="ambient ambient-three"></div>
 
-    <nav>
-      <a href="index.html">Accueil</a>
-      <a href="#documents">Documents</a>
-      <a href="#creation">Création</a>
-      <a href="#audio">Musique</a>
-      <a href="#informatique">Informatique</a>
-      <a href="#formations">Formations</a>
-      <a href="#contact">Contact</a>
-    </nav>
-  </div>
-</header>
+    <!-- NAVIGATION -->
+    <header class="site-header glass">
 
-<main>
+        <a href="index.html" class="brand">
+            <span class="brand-mark">R</span>
 
-  <!-- ACCUEIL DE LA PAGE -->
-
-  <section class="hero">
-    <div class="hero-content">
-      <div class="hero-text">
-        <span class="badge">BIENVENUE DANS NOTRE UNIVERS</span>
-
-        <h1>
-          Toutes vos idées,
-          <span>nos solutions numériques.</span>
-        </h1>
-
-        <p>
-          ROSIN DIGITAL HUB vous accompagne dans vos projets
-          professionnels, créatifs, éducatifs et numériques.
-          Découvrez un espace où la créativité rencontre la technologie.
-        </p>
-
-        <a href="#catalogue" class="btn btn-primary">
-          Découvrir nos services
+            <span>
+                ROSIN <b>DIGITAL HUB</b>
+                <small>Votre univers digital</small>
+            </span>
         </a>
-      </div>
-    </div>
 
-    <div class="hero-visual">
-      <div class="hero-orbit">
-        <div class="orbit-center">RH</div>
-      </div>
-    </div>
-  </section>
+        <button class="menu-toggle"
+                aria-label="Ouvrir le menu"
+                aria-expanded="false">
+            ☰
+        </button>
 
-  <!-- INTRODUCTION -->
+        <nav class="main-nav">
+            <a class="active" href="index.html">Accueil</a>
+            <a href="#espaces">Nos espaces</a>
+            <a href="services-numeriques.html">Services</a>
+            <a href="#apropos">À propos</a>
+            <a href="#contact">Contact</a>
+        </nav>
 
-  <section class="section-padding" id="catalogue">
-    <div class="section-heading">
-      <span class="badge">NOTRE CATALOGUE</span>
-      <h2>Découvrez nos différents domaines</h2>
-      <p>
-        Des prestations variées, pensées pour répondre
-        à vos besoins personnels, scolaires et professionnels.
-      </p>
-    </div>
-
-    <div class="services-grid">
-
-      <article class="service-card">
-        <div class="service-icon">📄</div>
-        <h3>Documents professionnels</h3>
-        <p>
-          Des documents soignés pour valoriser votre parcours
-          et faciliter vos démarches.
-        </p>
-        <a href="#documents" class="btn btn-outline">
-          Voir les prestations
+        <a class="button button-small button-glass header-cta"
+           href="https://wa.me/237695374966"
+           target="_blank"
+           rel="noopener">
+            Nous contacter ↗
         </a>
-      </article>
 
-      <article class="service-card">
-        <div class="service-icon">🎨</div>
-        <h3>Design et graphisme</h3>
-        <p>
-          Des créations visuelles personnalisées pour vos activités,
-          vos événements et vos marques.
-        </p>
-        <a href="#creation" class="btn btn-outline">
-          Voir les prestations
-        </a>
-      </article>
+    </header>
 
-      <article class="service-card">
-        <div class="service-icon">🎵</div>
-        <h3>Musique et audio</h3>
-        <p>
-          Des créations musicales personnalisées pour célébrer
-          vos moments et exprimer vos idées.
-        </p>
-        <a href="#audio" class="btn btn-outline">
-          Voir les prestations
-        </a>
-      </article>
 
-      <article class="service-card">
-        <div class="service-icon">💻</div>
-        <h3>Informatique et web</h3>
-        <p>
-          Des solutions numériques, des sites web
-          et un accompagnement informatique.
-        </p>
-        <a href="#informatique" class="btn btn-outline">
-          Voir les prestations
-        </a>
-      </article>
+    <main>
 
-      <article class="service-card">
-        <div class="service-icon">🌍</div>
-        <h3>Langues et formations</h3>
-        <p>
-          Développez vos compétences en langues
-          et dans les domaines numériques.
-        </p>
-        <a href="#formations" class="btn btn-outline">
-          Voir les formations
-        </a>
-      </article>
+        <!-- SECTION ACCUEIL -->
+        <section class="hero section-wrap">
 
-    </div>
-  </section>
+            <div class="hero-copy">
 
-  <!-- DOCUMENTS -->
+                <span class="eyebrow">
+                    <span class="live-dot"></span>
+                    BIENVENUE DANS NOTRE UNIVERS DIGITAL
+                </span>
 
-  <section class="section-padding" id="documents">
-    <div class="section-heading">
-      <span class="badge">ESPACE 01</span>
-      <h2>Documents et rédaction</h2>
-      <p>
-        Une présentation professionnelle de vos dossiers
-        et de vos documents administratifs.
-      </p>
-    </div>
+                <h1>
+                    Le numérique ouvre
+                    de <span class="gradient-text">
+                    nouvelles possibilités.</span>
+                </h1>
 
-    <div class="services-grid">
+                <p class="hero-lead">
+                    Apprenez, créez, explorez et développez vos projets
+                    avec ROSIN DIGITAL HUB.
 
-      <article class="service-card">
-        <div class="service-icon">📑</div>
-        <h3>CV professionnel</h3>
-        <p>Création et présentation de CV adaptés à votre parcours.</p>
-        <strong class="service-price">10 000 FCFA</strong>
-        <a href="https://wa.me/237695374966?text=Bonjour%20Rosin%2C%20je%20souhaite%20commander%20un%20CV%20professionnel."
-           class="btn btn-primary">Commander</a>
-      </article>
+                    Un espace conçu pour accompagner vos ambitions
+                    dans le monde numérique.
+                </p>
 
-      <article class="service-card">
-        <div class="service-icon">✉️</div>
-        <h3>Lettres professionnelles</h3>
-        <p>
-          Lettres de motivation, demandes d'emploi,
-          demandes de stage et courriers administratifs.
-        </p>
-        <strong class="service-price">Tarif sur demande</strong>
-        <a href="https://wa.me/237695374966?text=Bonjour%2C%20je%20souhaite%20une%20lettre%20professionnelle."
-           class="btn btn-primary">Commander</a>
-      </article>
+                <div class="hero-actions">
 
-      <article class="service-card">
-        <div class="service-icon">📝</div>
-        <h3>Rédaction et correction</h3>
-        <p>
-          Aide à la rédaction, correction et amélioration
-          de vos textes et documents.
-        </p>
-        <strong class="service-price">Tarif sur demande</strong>
-        <a href="https://wa.me/237695374966?text=Bonjour%2C%20je%20souhaite%20un%20service%20de%20redaction."
-           class="btn btn-primary">Commander</a>
-      </article>
+                    <a class="button button-primary"
+                       href="#espaces">
+                        Explorer nos espaces →
+                    </a>
 
-      <article class="service-card">
-        <div class="service-icon">📚</div>
-        <h3>Mise en forme de documents</h3>
-        <p>
-          Organisation et présentation de fiches,
-          bandes, rapports et autres documents.
-        </p>
-        <strong class="service-price">Tarif sur demande</strong>
-        <a href="https://wa.me/237695374966?text=Bonjour%2C%20je%20souhaite%20une%20mise%20en%20forme%20de%20document."
-           class="btn btn-primary">Commander</a>
-      </article>
+                    <a class="button button-glass"
+                       href="services-numeriques.html">
+                        Découvrir nos services
+                    </a>
 
-    </div>
-  </section>
+                </div>
 
-  <!-- CRÉATION GRAPHIQUE -->
+                <div class="hero-proof">
+                    <span class="proof-icon">✦</span>
+                    <span>
+                        Apprentissage · Créativité · Innovation
+                    </span>
+                </div>
 
-  <section class="section-padding" id="creation">
-    <div class="section-heading">
-      <span class="badge">ESPACE 02</span>
-      <h2>Design et création graphique</h2>
-      <p>
-        Donnez une identité visuelle remarquable
-        à vos projets et à vos activités.
-      </p>
-    </div>
+            </div>
 
-    <div class="services-grid">
 
-      <article class="service-card">
-        <div class="service-icon">✨</div>
-        <h3>Logo professionnel</h3>
-        <p>Création de logos et identités visuelles personnalisées.</p>
-        <strong class="service-price">10 000 FCFA</strong>
-        <a href="https://wa.me/237695374966?text=Bonjour%2C%20je%20souhaite%20commander%20un%20logo."
-           class="btn btn-primary">Commander</a>
-      </article>
+            <!-- ILLUSTRATION PRINCIPALE -->
+            <div class="hero-art">
 
-      <article class="service-card">
-        <div class="service-icon">🖼️</div>
-        <h3>Affiche publicitaire</h3>
-        <p>
-          Affiches pour événements, entreprises,
-          promotions et communications.
-        </p>
-        <strong class="service-price">15 000 FCFA</strong>
-        <a href="https://wa.me/237695374966?text=Bonjour%2C%20je%20souhaite%20une%20affiche%20publicitaire."
-           class="btn btn-primary">Commander</a>
-      </article>
+                <div class="orbit orbit-a"></div>
+                <div class="orbit orbit-b"></div>
 
-      <article class="service-card">
-        <div class="service-icon">📖</div>
-        <h3>Catalogue professionnel</h3>
-        <p>
-          Présentation élégante de vos produits,
-          prestations et activités.
-        </p>
-        <strong class="service-price">25 000 FCFA</strong>
-        <a href="https://wa.me/237695374966?text=Bonjour%2C%20je%20souhaite%20un%20catalogue%20professionnel."
-           class="btn btn-primary">Commander</a>
-      </article>
+                <div class="glass-orb">
+                    <span>R</span>
+                    <small>
+                        DIGITAL<br>
+                        HUB
+                    </small>
+                </div>
 
-      <article class="service-card">
-        <div class="service-icon">🎭</div>
-        <h3>Flyers et visuels personnalisés</h3>
-        <p>
-          Créations visuelles pour réseaux sociaux,
-          annonces et communications.
-        </p>
-        <strong class="service-price">Tarif sur demande</strong>
-        <a href="https://wa.me/237695374966?text=Bonjour%2C%20je%20souhaite%20un%20visuel%20personnalise."
-           class="btn btn-primary">Commander</a>
-      </article>
+                <div class="float-chip chip-one">
+                    ✦ Créativité
+                </div>
 
-      <article class="service-card">
-        <div class="service-icon">📸</div>
-        <h3>Création et modification d'images</h3>
-        <p>
-          Visuels personnalisés et adaptations graphiques
-          selon vos besoins.
-        </p>
-        <strong class="service-price">Tarif sur demande</strong>
-        <a href="https://wa.me/237695374966?text=Bonjour%2C%20je%20souhaite%20une%20creation%20d%27image."
-           class="btn btn-primary">Commander</a>
-      </article>
+                <div class="float-chip chip-two">
+                    ⌘ Technologie
+                </div>
 
-    </div>
-  </section>
+                <div class="float-chip chip-three">
+                    Aa Langues
+                </div>
 
-  <!-- MUSIQUE -->
+                <span class="spark spark-one">✧</span>
+                <span class="spark spark-two">✦</span>
+                <span class="spark spark-three">✧</span>
 
-  <section class="section-padding" id="audio">
-    <div class="section-heading">
-      <span class="badge">ESPACE 03</span>
-      <h2>Musique et créations audio</h2>
-      <p>
-        Des créations personnalisées pour vos anniversaires,
-        vos proches, vos événements et vos projets.
-      </p>
-    </div>
+            </div>
 
-    <div class="services-grid">
+        </section>
 
-      <article class="service-card">
-        <div class="service-icon">🎶</div>
-        <h3>Musique personnalisée</h3>
-        <p>
-          Une création musicale adaptée à votre message,
-          votre occasion et votre destinataire.
-        </p>
-        <strong class="service-price">5 000 FCFA</strong>
-        <a href="https://wa.me/237695374966?text=Bonjour%2C%20je%20souhaite%20une%20musique%20personnalisee."
-           class="btn btn-primary">Commander</a>
-      </article>
 
-      <article class="service-card">
-        <div class="service-icon">🎧</div>
-        <h3>Bandes sonores et créations audio</h3>
-        <p>
-          Accompagnement sonore et créations audio
-          pour vos projets et présentations.
-        </p>
-        <strong class="service-price">Tarif sur demande</strong>
-        <a href="https://wa.me/237695374966?text=Bonjour%2C%20je%20souhaite%20une%20creation%20audio."
-           class="btn btn-primary">Commander</a>
-      </article>
+        <!-- PRESENTATION -->
+        <section class="section-wrap intro-strip glass"
+                 id="apropos">
 
-    </div>
-  </section>
+            <div>
+                <span class="eyebrow">
+                    UN HUB, PLUSIEURS POSSIBILITÉS
+                </span>
 
-  <!-- INFORMATIQUE -->
+                <h2>
+                    Tout commence par une idée.
+                </h2>
+            </div>
 
-  <section class="section-padding" id="informatique">
-    <div class="section-heading">
-      <span class="badge">ESPACE 04</span>
-      <h2>Informatique et solutions web</h2>
-      <p>
-        Des solutions technologiques pour apprendre,
-        développer et faire évoluer vos projets.
-      </p>
-    </div>
+            <p>
+                ROSIN DIGITAL HUB est un univers consacré
+                à l'apprentissage, à la technologie, à la créativité
+                et aux solutions numériques.
 
-    <div class="services-grid">
+                Notre objectif : vous aider à apprendre,
+                développer vos compétences et concrétiser vos projets.
+            </p>
 
-      <article class="service-card">
-        <div class="service-icon">🌐</div>
-        <h3>Création de site web</h3>
-        <p>
-          Conception de sites web pour présenter
-          votre activité ou votre entreprise.
-        </p>
-        <strong class="service-price">50 000 FCFA</strong>
-        <a href="https://wa.me/237695374966?text=Bonjour%2C%20je%20souhaite%20creer%20un%20site%20web."
-           class="btn btn-primary">Commander</a>
-      </article>
+        </section>
 
-      <article class="service-card">
-        <div class="service-icon">💻</div>
-        <h3>Programmation et informatique</h3>
-        <p>
-          Accompagnement et prestations informatiques
-          selon la nature de votre projet.
-        </p>
-        <strong class="service-price">Tarif sur demande</strong>
-        <a href="https://wa.me/237695374966?text=Bonjour%2C%20je%20souhaite%20un%20service%20informatique."
-           class="btn btn-primary">Nous contacter</a>
-      </article>
 
-      <article class="service-card">
-        <div class="service-icon">🔐</div>
-        <h3>Réseaux et cybersécurité</h3>
-        <p>
-          Initiation, sensibilisation et accompagnement
-          dans les fondamentaux de la sécurité numérique.
-        </p>
-        <strong class="service-price">Tarif sur demande</strong>
-        <a href="https://wa.me/237695374966?text=Bonjour%2C%20je%20souhaite%20des%20informations%20sur%20les%20services%20reseaux."
-           class="btn btn-primary">Nous contacter</a>
-      </article>
+        <!-- NOS SIX ESPACES -->
+        <section class="section-wrap section-space"
+                 id="espaces">
 
-    </div>
-  </section>
+            <div class="section-heading">
 
-  <!-- FORMATIONS -->
+                <div>
+                    <span class="eyebrow">
+                        DÉCOUVREZ NOS UNIVERS
+                    </span>
 
-  <section class="section-padding" id="formations">
-    <div class="section-heading">
-      <span class="badge">ESPACE 05</span>
-      <h2>Langues et formations</h2>
-      <p>
-        Apprenez, pratiquez et développez
-        de nouvelles compétences.
-      </p>
-    </div>
+                    <h2>
+                        Explorez nos
+                        <span class="gradient-text">
+                            six espaces
+                        </span>
+                    </h2>
+                </div>
 
-    <div class="services-grid">
+                <p>
+                    Chaque espace possède sa propre spécialité.
+                    Cliquez pour découvrir son contenu.
+                </p>
 
-      <article class="service-card">
-        <div class="service-icon">🇩🇪</div>
-        <h3>Formation en allemand</h3>
-        <p>
-          Cours, grammaire, vocabulaire, expression orale,
-          exercices et évaluations.
-        </p>
-        <strong class="service-price">5 000 FCFA / mois</strong>
-        <a href="https://wa.me/237695374966?text=Bonjour%2C%20je%20souhaite%20m%27inscrire%20aux%20cours%20d%27allemand."
-           class="btn btn-primary">S'inscrire</a>
-      </article>
+            </div>
 
-      <article class="service-card">
-        <div class="service-icon">🇬🇧</div>
-        <h3>Formation en anglais</h3>
-        <p>
-          Apprentissage progressif, vocabulaire,
-          grammaire, compréhension et expression.
-        </p>
-        <strong class="service-price">Tarif sur demande</strong>
-        <a href="https://wa.me/237695374966?text=Bonjour%2C%20je%20souhaite%20des%20informations%20sur%20les%20cours%20d%27anglais."
-           class="btn btn-primary">S'inscrire</a>
-      </article>
 
-      <article class="service-card">
-        <div class="service-icon">🧠</div>
-        <h3>Apprentissage informatique</h3>
-        <p>
-          Initiation aux outils numériques,
-          programmation et compétences informatiques.
-        </p>
-        <strong class="service-price">Tarif sur demande</strong>
-        <a href="https://wa.me/237695374966?text=Bonjour%2C%20je%20souhaite%20des%20informations%20sur%20la%20formation%20informatique."
-           class="btn btn-primary">S'inscrire</a>
-      </article>
+            <div class="space-grid">
 
-    </div>
-  </section>
 
-  <!-- CONTACT -->
+                <!-- ESPACE 1 -->
+                <a class="space-card glass"
+                   href="rosin-languages.html">
 
-  <section class="contact" id="contact">
-    <div class="contact-grid">
+                    <span class="space-icon">文</span>
 
-      <div class="contact-text">
-        <span class="badge">PARLONS DE VOTRE PROJET</span>
-        <h2>Une idée ? Un besoin ?</h2>
-        <p>
-          Notre équipe est disponible pour vous renseigner
-          et vous accompagner dans le choix de votre prestation.
-        </p>
+                    <span class="card-kicker">
+                        FORMATION
+                    </span>
 
-        <div class="contact-item">
-          <strong>WhatsApp – Rosin</strong><br>
-          <a href="https://wa.me/237695374966">
-            +237 695 374 966
-          </a>
+                    <h3>Rosin Languages</h3>
+
+                    <p>
+                        Apprenez l'allemand et l'anglais
+                        avec des cours, des exercices,
+                        de la grammaire et des entraînements.
+                    </p>
+
+                    <span class="card-link">
+                        Découvrir l'espace <b>↗</b>
+                    </span>
+
+                </a>
+
+
+                <!-- ESPACE 2 -->
+                <a class="space-card glass"
+                   href="rosin-tech.html">
+
+                    <span class="space-icon">⌘</span>
+
+                    <span class="card-kicker">
+                        TECHNOLOGIE
+                    </span>
+
+                    <h3>Rosin Tech</h3>
+
+                    <p>
+                        Découvrez la programmation,
+                        les réseaux informatiques,
+                        le développement web et les bases
+                        de la cybersécurité.
+                    </p>
+
+                    <span class="card-link">
+                        Découvrir l'espace <b>↗</b>
+                    </span>
+
+                </a>
+
+
+                <!-- ESPACE 3 -->
+                <a class="space-card glass"
+                   href="rosin-creative.html">
+
+                    <span class="space-icon">✧</span>
+
+                    <span class="card-kicker">
+                        CRÉATION
+                    </span>
+
+                    <h3>Rosin Creative</h3>
+
+                    <p>
+                        Explorez notre univers de création :
+                        logos, affiches, flyers, catalogues
+                        et réalisations graphiques.
+                    </p>
+
+                    <span class="card-link">
+                        Découvrir l'espace <b>↗</b>
+                    </span>
+
+                </a>
+
+
+                <!-- ESPACE 4 -->
+                <a class="space-card glass"
+                   href="rosin-ai.html">
+
+                    <span class="space-icon">✳</span>
+
+                    <span class="card-kicker">
+                        INTELLIGENCE ARTIFICIELLE
+                    </span>
+
+                    <h3>Rosin AI</h3>
+
+                    <p>
+                        Un espace d'assistance pour la rédaction,
+                        les explications pédagogiques,
+                        les idées et l'organisation de projets.
+                    </p>
+
+                    <span class="card-link">
+                        Découvrir l'espace <b>↗</b>
+                    </span>
+
+                </a>
+
+
+                <!-- ESPACE 5 -->
+                <a class="space-card glass"
+                   href="quiz-examens.html">
+
+                    <span class="space-icon">✓</span>
+
+                    <span class="card-kicker">
+                        ÉVALUATION
+                    </span>
+
+                    <h3>Quiz & Examens</h3>
+
+                    <p>
+                        Testez vos connaissances,
+                        entraînez-vous avec des questionnaires
+                        et évaluez votre progression.
+                    </p>
+
+                    <span class="card-link">
+                        Découvrir l'espace <b>↗</b>
+                    </span>
+
+                </a>
+
+
+                <!-- ESPACE 6 -->
+                <a class="space-card glass"
+                   href="services-numeriques.html">
+
+                    <span class="space-icon">◈</span>
+
+                    <span class="card-kicker">
+                        PRESTATIONS
+                    </span>
+
+                    <h3>Services numériques</h3>
+
+                    <p>
+                        CV professionnels, documents,
+                        logos, affiches, musiques personnalisées
+                        et création de sites web.
+                    </p>
+
+                    <span class="card-link">
+                        Découvrir les services <b>↗</b>
+                    </span>
+
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- SECTION PROJET -->
+        <section class="section-wrap callout glass">
+
+            <div>
+
+                <span class="eyebrow">
+                    UN PROJET EN TÊTE ?
+                </span>
+
+                <h2>
+                    Faisons avancer vos idées.
+                </h2>
+
+                <p>
+                    Vous avez un projet, une question ou besoin
+                    d'une prestation numérique ?
+
+                    Notre équipe est disponible pour échanger avec vous.
+                </p>
+
+            </div>
+
+            <a class="button button-primary"
+               href="https://wa.me/237695374966?text=Bonjour%20ROSIN%20DIGITAL%20HUB%2C%20je%20souhaite%20parler%20d%27un%20projet."
+               target="_blank"
+               rel="noopener">
+                Parler de mon projet ↗
+            </a>
+
+        </section>
+
+    </main>
+
+
+    <!-- PIED DE PAGE -->
+    <footer class="site-footer section-wrap"
+            id="contact">
+
+        <div class="footer-top">
+
+            <a class="brand" href="index.html">
+
+                <span class="brand-mark">R</span>
+
+                <span>
+                    ROSIN <b>DIGITAL HUB</b>
+                    <small>Votre univers digital</small>
+                </span>
+
+            </a>
+
+            <p>
+                Apprendre. Créer. Innover.
+            </p>
+
+            <a href="https://wa.me/237695374966"
+               target="_blank"
+               rel="noopener">
+                WhatsApp : +237 695 374 966 ↗
+            </a>
+
         </div>
 
-        <div class="contact-item">
-          <strong>WhatsApp – Contact secondaire</strong><br>
-          <a href="https://wa.me/237676803206">
-            +237 676 803 206
-          </a>
+
+        <div class="footer-bottom">
+
+            <span>
+                © <span data-year></span>
+                ROSIN DIGITAL HUB.
+                Tous droits réservés.
+            </span>
+
+            <span>
+                Conçu avec ambition au Cameroun.
+            </span>
+
         </div>
-      </div>
 
-      <div class="contact-panel">
-        <h3>ROSIN DIGITAL HUB</h3>
-        <p>
-          Votre partenaire pour les services professionnels,
-          la créativité, la formation et le numérique.
-        </p>
-        <br>
-        <a href="https://wa.me/237695374966?text=Bonjour%20ROSIN%20DIGITAL%20HUB%2C%20je%20souhaite%20obtenir%20des%20informations."
-           class="btn btn-primary">
-          Discuter sur WhatsApp
-        </a>
-      </div>
+    </footer>
 
-    </div>
-  </section>
-
-</main>
-
-<footer class="footer">
-  <div class="footer-content">
-    <div class="footer-logo">ROSIN DIGITAL HUB</div>
-
-    <div>
-      <a href="index.html">Accueil</a>
-      &nbsp; | &nbsp;
-      <a href="#catalogue">Nos services</a>
-      &nbsp; | &nbsp;
-      <a href="#contact">Contact</a>
-    </div>
-
-    <p class="copyright">
-      © 2026 ROSIN DIGITAL HUB. Tous droits réservés.
-    </p>
-  </div>
-</footer>
-
-<script src="script.js"></script>
 </body>
-          </html>
-          
+  </html>
+  
