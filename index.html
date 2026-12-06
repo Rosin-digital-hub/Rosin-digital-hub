@@ -4,852 +4,531 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
+  <meta name="description" content="ROSIN DIGITAL HUB : apprendre, créer et innover grâce aux langues, à la technologie et aux services numériques.">
   <meta name="theme-color" content="#0A1931">
-  <meta name="description" content="ROSIN DIGITAL HUB : une plateforme dédiée aux langues, à la technologie, à la création numérique, à l'intelligence artificielle et à la formation.">
 
   <title>ROSIN DIGITAL HUB | Apprendre, créer et innover</title>
 
-  <style>
-    :root {
-      --navy: #0A1931;
-      --navy-light: #142B49;
-      --gold: #D4AF7A;
-      --ivory: #FFFEF8;
-      --white: #FFFFFF;
-      --text: #243247;
-      --muted: #697586;
-      --border: #E8DDC5;
-      --shadow: 0 12px 35px rgba(10, 25, 49, .08);
-    }
-
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-    }
-
-    html {
-      scroll-behavior: smooth;
-      scroll-padding-top: 85px;
-    }
-
-    body {
-      font-family: Arial, Helvetica, sans-serif;
-      background: var(--ivory);
-      color: var(--text);
-      line-height: 1.6;
-    }
-
-    a {
-      text-decoration: none;
-    }
-
-    button {
-      font: inherit;
-    }
-
-    /* NAVIGATION */
-
-    header {
-      background: var(--navy);
-      color: var(--white);
-      position: sticky;
-      top: 0;
-      z-index: 1000;
-      box-shadow: 0 3px 15px rgba(0,0,0,.12);
-    }
-
-    .navbar {
-      max-width: 1200px;
-      margin: auto;
-      padding: 15px 22px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 20px;
-    }
-
-    .logo {
-      font-size: 21px;
-      font-weight: 900;
-      letter-spacing: 1px;
-      color: white;
-      white-space: nowrap;
-    }
-
-    .logo span {
-      color: var(--gold);
-    }
-
-    .nav-links {
-      display: flex;
-      align-items: center;
-      gap: 22px;
-    }
-
-    .nav-links a {
-      color: white;
-      font-size: 13px;
-      transition: .3s;
-    }
-
-    .nav-links a:hover {
-      color: var(--gold);
-    }
-
-    .nav-contact {
-      background: var(--gold);
-      color: var(--navy) !important;
-      padding: 10px 17px;
-      border-radius: 25px;
-      font-weight: bold;
-    }
-
-    .menu-toggle {
-      display: none;
-      border: 1px solid var(--gold);
-      background: transparent;
-      color: white;
-      padding: 7px 12px;
-      border-radius: 8px;
-      cursor: pointer;
-    }
-
-    /* ACCUEIL */
-
-    .hero {
-      background:
-        radial-gradient(circle at 85% 20%, rgba(212,175,122,.16), transparent 30%),
-        linear-gradient(135deg, var(--navy), var(--navy-light));
-      color: white;
-      padding: 95px 22px 85px;
-      text-align: center;
-    }
-
-    .hero-content {
-      max-width: 850px;
-      margin: auto;
-    }
-
-    .hero-label {
-      display: inline-block;
-      border: 1px solid rgba(212,175,122,.55);
-      color: var(--gold);
-      padding: 7px 17px;
-      border-radius: 30px;
-      font-size: 12px;
-      letter-spacing: 2px;
-      margin-bottom: 23px;
-    }
-
-    .hero h1 {
-      font-size: clamp(34px, 6vw, 58px);
-      line-height: 1.15;
-      margin-bottom: 20px;
-    }
-
-    .hero h1 span {
-      color: var(--gold);
-    }
-
-    .hero p {
-      max-width: 680px;
-      margin: 0 auto 30px;
-      color: #E4E8EF;
-      font-size: 16px;
-      line-height: 1.8;
-    }
-
-    .hero-buttons {
-      display: flex;
-      justify-content: center;
-      flex-wrap: wrap;
-      gap: 12px;
-    }
-
-    .btn {
-      display: inline-block;
-      padding: 14px 24px;
-      border-radius: 30px;
-      font-size: 14px;
-      font-weight: bold;
-      transition: .3s;
-    }
-
-    .btn-gold {
-      background: var(--gold);
-      color: var(--navy);
-    }
-
-    .btn-outline {
-      border: 1px solid var(--gold);
-      color: white;
-    }
-
-    .btn:hover {
-      transform: translateY(-3px);
-      box-shadow: 0 8px 20px rgba(0,0,0,.15);
-    }
-
-    /* SECTION GENERALE */
-
-    .section {
-      max-width: 1200px;
-      margin: auto;
-      padding: 75px 22px;
-    }
-
-    .section-heading {
-      text-align: center;
-      max-width: 700px;
-      margin: 0 auto 38px;
-    }
-
-    .section-heading .small-title {
-      color: #A17C49;
-      font-weight: bold;
-      font-size: 12px;
-      letter-spacing: 2px;
-      text-transform: uppercase;
-    }
-
-    .section-heading h2 {
-      color: var(--navy);
-      font-size: clamp(26px, 4vw, 36px);
-      margin: 10px 0;
-    }
-
-    .section-heading p {
-      color: var(--muted);
-      font-size: 15px;
-    }
-
-    /* PRESENTATION */
-
-    .intro {
-      background: white;
-      border: 1px solid var(--border);
-      border-radius: 20px;
-      padding: 30px;
-      display: grid;
-      grid-template-columns: 1.2fr .8fr;
-      gap: 30px;
-      align-items: center;
-      box-shadow: var(--shadow);
-    }
-
-    .intro h2 {
-      color: var(--navy);
-      font-size: 25px;
-      margin-bottom: 12px;
-    }
-
-    .intro p {
-      color: var(--muted);
-      font-size: 15px;
-    }
-
-    .intro-highlight {
-      background: var(--navy);
-      color: white;
-      padding: 25px;
-      border-radius: 16px;
-      text-align: center;
-    }
-
-    .intro-highlight strong {
-      display: block;
-      color: var(--gold);
-      font-size: 38px;
-      margin-bottom: 5px;
-    }
-
-    /* LES SIX ESPACES */
-
-    .spaces {
-      background: #F8F5ED;
-    }
-
-    .spaces-inner {
-      max-width: 1200px;
-      margin: auto;
-      padding: 75px 22px;
-    }
-
-    .spaces-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 20px;
-    }
-
-    .space-card {
-      background: white;
-      border: 1px solid var(--border);
-      border-radius: 18px;
-      padding: 27px 22px;
-      box-shadow: 0 5px 18px rgba(10,25,49,.04);
-      transition: .3s;
-      display: flex;
-      flex-direction: column;
-      align-items: flex-start;
-    }
-
-    .space-card:hover {
-      transform: translateY(-6px);
-      box-shadow: var(--shadow);
-      border-color: var(--gold);
-    }
-
-    .space-icon {
-      width: 55px;
-      height: 55px;
-      display: grid;
-      place-items: center;
-      background: #F8F3E9;
-      border-radius: 14px;
-      font-size: 27px;
-      margin-bottom: 17px;
-    }
-
-    .space-card h3 {
-      color: var(--navy);
-      font-size: 19px;
-      margin-bottom: 9px;
-    }
-
-    .space-card p {
-      color: var(--muted);
-      font-size: 14px;
-      margin-bottom: 18px;
-      flex-grow: 1;
-    }
-
-    .space-card a {
-      color: #98703F;
-      font-size: 13px;
-      font-weight: bold;
-    }
-
-    .space-card a:hover {
-      text-decoration: underline;
-    }
-
-    /* DETAIL DES ESPACES */
-
-    .details-grid {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 18px;
-    }
-
-    .detail-item {
-      background: white;
-      border: 1px solid var(--border);
-      border-radius: 15px;
-      padding: 23px;
-    }
-
-    .detail-item h3 {
-      color: var(--navy);
-      margin-bottom: 8px;
-      font-size: 17px;
-    }
-
-    .detail-item p {
-      color: var(--muted);
-      font-size: 14px;
-    }
-
-    .detail-item .status {
-      display: inline-block;
-      margin-top: 13px;
-      color: #8B673A;
-      background: #F8F1E5;
-      padding: 5px 10px;
-      border-radius: 20px;
-      font-size: 11px;
-      font-weight: bold;
-    }
-
-    /* CONTACT */
-
-    .contact-section {
-      background: var(--navy);
-      color: white;
-      text-align: center;
-      padding: 70px 22px;
-    }
-
-    .contact-section h2 {
-      color: var(--gold);
-      font-size: 30px;
-      margin-bottom: 12px;
-    }
-
-    .contact-section p {
-      color: #E4E8EF;
-      max-width: 600px;
-      margin: 0 auto 25px;
-      font-size: 15px;
-    }
-
-    .contact-buttons {
-      display: flex;
-      justify-content: center;
-      flex-wrap: wrap;
-      gap: 12px;
-    }
-
-    .btn-whatsapp {
-      background: #25D366;
-      color: white;
-    }
-
-    /* PIED DE PAGE */
-
-    footer {
-      background: #071326;
-      color: #D4AF7A;
-      padding: 27px 20px;
-      text-align: center;
-      font-size: 13px;
-      line-height: 1.9;
-    }
-
-    footer strong {
-      font-size: 17px;
-    }
-
-    footer a {
-      color: white;
-    }
-
-    /* RESPONSIVE */
-
-    @media (max-width: 850px) {
-      .menu-toggle {
-        display: block;
-      }
-
-      .nav-links {
-        display: none;
-        position: absolute;
-        top: 100%;
-        left: 0;
-        width: 100%;
-        background: var(--navy);
-        padding: 20px;
-        flex-direction: column;
-        align-items: stretch;
-        gap: 17px;
-        border-top: 1px solid rgba(212,175,122,.3);
-      }
-
-      .nav-links.active {
-        display: flex;
-      }
-
-      .nav-links a {
-        text-align: center;
-        padding: 8px;
-      }
-
-      .spaces-grid {
-        grid-template-columns: repeat(2, 1fr);
-      }
-
-      .intro {
-        grid-template-columns: 1fr;
-      }
-    }
-
-    @media (max-width: 520px) {
-      .navbar {
-        padding: 14px 15px;
-      }
-
-      .logo {
-        font-size: 17px;
-      }
-
-      .hero {
-        padding: 70px 18px;
-      }
-
-      .hero p {
-        font-size: 14px;
-      }
-
-      .spaces-grid,
-      .details-grid {
-        grid-template-columns: 1fr;
-      }
-
-      .section,
-      .spaces-inner {
-        padding: 55px 17px;
-      }
-
-      .intro {
-        padding: 22px;
-      }
-
-      .btn {
-        width: 100%;
-        max-width: 290px;
-        text-align: center;
-      }
-    }
-
-    @media (prefers-reduced-motion: reduce) {
-      html {
-        scroll-behavior: auto;
-      }
-
-      * {
-        transition: none !important;
-      }
-    }
-  </style>
+  <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-  <!-- NAVIGATION -->
-  <header>
-    <nav class="navbar">
+  <!-- BARRE DE NAVIGATION -->
+  <header class="header" id="accueil">
+    <nav class="navbar container">
+
       <a href="#accueil" class="logo">
-        ROSIN <span>DIGITAL HUB</span>
+        <span class="logo-mark">R</span>
+        <span>ROSIN <strong>DIGITAL HUB</strong></span>
       </a>
 
-      <button
-        class="menu-toggle"
-        id="menuToggle"
-        aria-label="Ouvrir le menu"
-        aria-expanded="false"
-        aria-controls="navLinks">
-        ☰ Menu
+      <button class="menu-toggle" id="menuToggle" aria-label="Ouvrir le menu">
+        ☰
       </button>
 
-      <div class="nav-links" id="navLinks">
-        <a href="#accueil">Accueil</a>
-        <a href="#apropos">À propos</a>
-        <a href="#espaces">Nos espaces</a>
-        <a href="#contact" class="nav-contact">Contact</a>
-      </div>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#accueil">Accueil</a></li>
+        <li><a href="#espaces">Nos espaces</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#realisations">Réalisations</a></li>
+        <li><a href="#apropos">À propos</a></li>
+        <li><a href="#contact" class="nav-cta">Nous contacter</a></li>
+      </ul>
+
     </nav>
   </header>
 
+
   <main>
 
-    <!-- ACCUEIL -->
-    <section class="hero" id="accueil">
-      <div class="hero-content">
+    <!-- SECTION ACCUEIL -->
+    <section class="hero">
+      <div class="hero-background"></div>
 
-        <span class="hero-label">BIENVENUE SUR NOTRE PLATEFORME</span>
+      <div class="container hero-content">
 
-        <h1>
-          Bienvenue chez<br>
-          <span>ROSIN DIGITAL HUB</span>
-        </h1>
+        <div class="hero-text">
+          <span class="eyebrow">BIENVENUE DANS NOTRE UNIVERS DIGITAL</span>
 
-        <p>
-          Apprendre, créer, comprendre et innover.
-          Découvrez un univers numérique consacré aux langues,
-          à la technologie, à la créativité et au développement
-          des compétences.
-        </p>
+          <h1>
+            Le numérique prend
+            <span>une nouvelle dimension.</span>
+          </h1>
 
-        <div class="hero-buttons">
-          <a href="#espaces" class="btn btn-gold">
-            Découvrir nos espaces
-          </a>
+          <p>
+            Apprendre, développer ses compétences, créer et innover.
+            Découvrez un univers numérique pensé pour votre évolution.
+          </p>
 
-          <a href="#apropos" class="btn btn-outline">
-            En savoir plus
-          </a>
+          <div class="hero-buttons">
+            <a href="#espaces" class="btn btn-primary">
+              Découvrir nos espaces
+            </a>
+
+            <a href="#services" class="btn btn-outline">
+              Explorer nos services
+            </a>
+          </div>
+
+          <div class="hero-note">
+            <span>✦</span>
+            Apprendre autrement. Créer sans limites.
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="floating-card card-one">
+            <span>🇩🇪</span>
+            <div>
+              <strong>Rosin Languages</strong>
+              <small>Apprenez de nouvelles langues</small>
+            </div>
+          </div>
+
+          <div class="floating-card card-two">
+            <span>💻</span>
+            <div>
+              <strong>Rosin Tech</strong>
+              <small>Explorez la technologie</small>
+            </div>
+          </div>
+
+          <div class="floating-card card-three">
+            <span>✨</span>
+            <div>
+              <strong>Innovation digitale</strong>
+              <small>Votre potentiel, notre univers</small>
+            </div>
+          </div>
+
+          <div class="hero-orbit">
+            <div class="orbit-center">RDH</div>
+          </div>
         </div>
 
       </div>
     </section>
 
-    <!-- PRESENTATION -->
-    <section class="section" id="apropos">
 
-      <div class="intro">
+    <!-- SECTION INTRODUCTION -->
+    <section class="intro section-padding" id="apropos">
+      <div class="container intro-grid">
 
         <div>
-          <h2>Un univers numérique, plusieurs possibilités.</h2>
+          <span class="eyebrow">QUI SOMMES-NOUS ?</span>
 
-          <p>
-            ROSIN DIGITAL HUB est une plateforme qui rassemble
-            plusieurs domaines d'apprentissage et de création
-            numérique au même endroit.
-            <br><br>
-            Notre ambition est de faciliter l'accès au savoir,
-            d'encourager la créativité et d'accompagner chacun
-            dans le développement de ses compétences.
-          </p>
+          <h2>
+            Bien plus qu'un site.
+            <span>Un univers de possibilités.</span>
+          </h2>
         </div>
 
-        <div class="intro-highlight">
-          <strong>06</strong>
-          <span>Espaces pour apprendre, créer et progresser</span>
+        <div>
+          <p>
+            ROSIN DIGITAL HUB est une plateforme numérique qui rassemble
+            l'apprentissage, la technologie, la créativité et les services
+            digitaux dans un seul environnement.
+          </p>
+
+          <p>
+            Notre ambition est de rendre les connaissances et les solutions
+            numériques plus accessibles, pratiques et utiles.
+          </p>
+
+          <a href="#espaces" class="text-link">
+            Explorer notre univers →
+          </a>
         </div>
 
       </div>
-
     </section>
 
-    <!-- NOS SIX ESPACES -->
-    <section class="spaces" id="espaces">
 
-      <div class="spaces-inner">
+    <!-- LES SIX ESPACES -->
+    <section class="spaces section-padding" id="espaces">
+      <div class="container">
 
         <div class="section-heading">
-          <span class="small-title">Explorez notre univers</span>
-          <h2>Nos six espaces</h2>
+          <span class="eyebrow">EXPLOREZ NOS UNIVERS</span>
+          <h2>Six espaces. <span>Une seule destination.</span></h2>
           <p>
-            Chaque espace possède sa propre mission.
-            Choisissez votre domaine et découvrez les possibilités.
+            Découvrez les différentes expériences proposées par
+            ROSIN DIGITAL HUB.
           </p>
         </div>
 
         <div class="spaces-grid">
 
+          <!-- ESPACE 1 -->
           <article class="space-card">
             <div class="space-icon">🇩🇪</div>
+            <span class="space-number">01 / LANGUES</span>
             <h3>Rosin Languages</h3>
             <p>
-              Apprentissage de l'allemand et de l'anglais,
-              leçons, vocabulaire, grammaire, exercices
-              et préparation aux examens.
+              Apprenez l'allemand et l'anglais grâce aux cours,
+              aux exercices, aux dialogues et aux évaluations.
             </p>
-            <a href="#languages">Découvrir cet espace →</a>
+            <a href="#langues" class="card-link">Découvrir l'espace →</a>
           </article>
 
+          <!-- ESPACE 2 -->
           <article class="space-card">
             <div class="space-icon">💻</div>
+            <span class="space-number">02 / TECHNOLOGIE</span>
             <h3>Rosin Tech</h3>
             <p>
-              Informatique, programmation, développement web,
-              réseaux informatiques et découverte
-              de la cybersécurité.
+              Découvrez la programmation, les réseaux informatiques,
+              les systèmes et les bases de la cybersécurité.
             </p>
-            <a href="#tech">Découvrir cet espace →</a>
+            <a href="#tech" class="card-link">Découvrir l'espace →</a>
           </article>
 
+          <!-- ESPACE 3 -->
           <article class="space-card">
             <div class="space-icon">🎨</div>
+            <span class="space-number">03 / CRÉATIVITÉ</span>
             <h3>Rosin Creative</h3>
             <p>
-              Création graphique, affiches, logos,
-              identité visuelle, communication
-              et projets créatifs.
+              Explorez la création graphique, les affiches,
+              les logos, les visuels et les projets créatifs.
             </p>
-            <a href="#creative">Découvrir cet espace →</a>
+            <a href="#creative" class="card-link">Découvrir l'espace →</a>
           </article>
 
+          <!-- ESPACE 4 -->
           <article class="space-card">
             <div class="space-icon">🤖</div>
+            <span class="space-number">04 / INTELLIGENCE ARTIFICIELLE</span>
             <h3>Rosin AI</h3>
             <p>
-              Intelligence artificielle, assistance
-              à la rédaction, explications pédagogiques
-              et accompagnement dans les apprentissages.
+              Découvrez des outils d'assistance pour rédiger,
+              comprendre des notions et développer vos idées.
             </p>
-            <a href="#ai">Découvrir cet espace →</a>
+            <a href="#ai" class="card-link">Découvrir l'espace →</a>
           </article>
 
+          <!-- ESPACE 5 -->
           <article class="space-card">
             <div class="space-icon">📝</div>
+            <span class="space-number">05 / ÉVALUATION</span>
             <h3>Quiz & Examens</h3>
             <p>
-              Exercices interactifs, questionnaires,
-              évaluations, entraînements et suivi
-              des connaissances.
+              Entraînez-vous avec des questionnaires,
+              des évaluations et des exercices de révision.
             </p>
-            <a href="#quiz">Découvrir cet espace →</a>
+            <a href="#quiz" class="card-link">Découvrir l'espace →</a>
           </article>
 
+          <!-- ESPACE 6 -->
           <article class="space-card">
             <div class="space-icon">🌐</div>
+            <span class="space-number">06 / PRESTATIONS</span>
             <h3>Services numériques</h3>
             <p>
-              Création de CV, mise en forme de documents,
-              conception de sites web et accompagnement
-              dans les projets numériques.
+              Découvrez nos prestations en documents,
+              CV, création graphique et solutions web.
             </p>
-            <a href="#services">Découvrir cet espace →</a>
+            <a href="#services" class="card-link">Voir les services →</a>
           </article>
 
         </div>
       </div>
     </section>
 
-    <!-- PRESENTATION DETAILLEE DES ESPACES -->
-    <section class="section" id="decouvrir">
 
-      <div class="section-heading">
-        <span class="small-title">Notre vision</span>
-        <h2>Découvrez nos domaines</h2>
-        <p>
-          Les espaces seront développés progressivement
-          avec leurs propres contenus et fonctionnalités.
-        </p>
+    <!-- ROSIN LANGUAGES -->
+    <section class="detail-section section-padding" id="langues">
+      <div class="container">
+
+        <div class="section-heading">
+          <span class="eyebrow">01 — ROSIN LANGUAGES</span>
+          <h2>Les langues ouvrent <span>de nouvelles portes.</span></h2>
+          <p>Choisissez votre parcours d'apprentissage.</p>
+        </div>
+
+        <div class="language-grid">
+
+          <article class="language-card">
+            <div class="language-flag">🇩🇪</div>
+            <h3>Apprendre l'allemand</h3>
+            <p>
+              Vocabulaire, grammaire, compréhension,
+              expression orale et écrite.
+            </p>
+            <div class="level-list">
+              <span>A1 — Débutant</span>
+              <span>A2 — Élémentaire</span>
+              <span>B1 — Intermédiaire</span>
+              <span>B2 — Avancé</span>
+            </div>
+            <a href="#contact" class="btn btn-primary">Accéder aux cours</a>
+          </article>
+
+          <article class="language-card">
+            <div class="language-flag">🇬🇧</div>
+            <h3>Learn English</h3>
+            <p>
+              Vocabulary, grammar, listening,
+              speaking, reading and writing.
+            </p>
+            <div class="level-list">
+              <span>A1 — Beginner</span>
+              <span>A2 — Elementary</span>
+              <span>B1 — Intermediate</span>
+              <span>B2 — Upper intermediate</span>
+            </div>
+            <a href="#contact" class="btn btn-primary">Accéder aux cours</a>
+          </article>
+
+        </div>
       </div>
+    </section>
 
-      <div class="details-grid">
 
-        <article class="detail-item" id="languages">
-          <h3>🇩🇪 Rosin Languages</h3>
+    <!-- ROSIN TECH -->
+    <section class="detail-section alternate section-padding" id="tech">
+      <div class="container detail-content">
+        <span class="eyebrow">02 — ROSIN TECH</span>
+        <h2>Comprendre la technologie. <span>Construire l'avenir.</span></h2>
+        <p>
+          Développez vos connaissances dans les domaines de
+          l'informatique et des nouvelles technologies.
+        </p>
+
+        <div class="topic-list">
+          <div class="topic-card">⌨️ Programmation et développement web</div>
+          <div class="topic-card">🌐 Réseaux informatiques</div>
+          <div class="topic-card">🔐 Fondamentaux de la cybersécurité</div>
+          <div class="topic-card">🖥️ Systèmes et outils informatiques</div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ROSIN CREATIVE -->
+    <section class="detail-section section-padding" id="creative">
+      <div class="container detail-content">
+        <span class="eyebrow">03 — ROSIN CREATIVE</span>
+        <h2>Donnez vie à <span>vos idées.</span></h2>
+        <p>
+          Un espace consacré à la création visuelle et à l'expression
+          de votre imagination.
+        </p>
+
+        <div class="topic-list">
+          <div class="topic-card">🎨 Création de logos</div>
+          <div class="topic-card">🖼️ Flyers et affiches</div>
+          <div class="topic-card">📱 Visuels pour les réseaux sociaux</div>
+          <div class="topic-card">✨ Identité visuelle et design</div>
+        </div>
+
+        <a href="#realisations" class="btn btn-primary">Voir les réalisations</a>
+      </div>
+    </section>
+
+
+    <!-- ROSIN AI -->
+    <section class="detail-section alternate section-padding" id="ai">
+      <div class="container detail-content">
+        <span class="eyebrow">04 — ROSIN AI</span>
+        <h2>L'intelligence artificielle <span>à votre service.</span></h2>
+        <p>
+          Un espace dédié à la découverte et à l'utilisation
+          des outils d'intelligence artificielle.
+        </p>
+
+        <div class="topic-list">
+          <div class="topic-card">✍️ Aide à la rédaction</div>
+          <div class="topic-card">📚 Explications pédagogiques</div>
+          <div class="topic-card">💡 Développement d'idées</div>
+          <div class="topic-card">🧠 Découverte des outils IA</div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- QUIZ ET EXAMENS -->
+    <section class="detail-section section-padding" id="quiz">
+      <div class="container detail-content">
+        <span class="eyebrow">05 — QUIZ & EXAMENS</span>
+        <h2>Testez vos connaissances. <span>Progressez.</span></h2>
+        <p>
+          Un espace consacré à l'entraînement, à la révision
+          et à l'évaluation des connaissances.
+        </p>
+
+        <div class="topic-list">
+          <div class="topic-card">📝 Quiz de connaissances</div>
+          <div class="topic-card">📖 Exercices de révision</div>
+          <div class="topic-card">🏆 Évaluations par niveau</div>
+          <div class="topic-card">✅ Corrections et explications</div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- SERVICES NUMÉRIQUES -->
+    <section class="services section-padding" id="services">
+      <div class="container">
+
+        <div class="section-heading">
+          <span class="eyebrow">06 — SERVICES NUMÉRIQUES</span>
+          <h2>Des solutions adaptées <span>à vos projets.</span></h2>
           <p>
-            Des parcours d'apprentissage pour progresser
-            en allemand et en anglais, du niveau débutant
-            aux niveaux avancés.
+            Découvrez nos prestations et contactez-nous
+            pour obtenir un tarif avant toute commande.
           </p>
-          <span class="status">Développement progressif</span>
-        </article>
+        </div>
 
-        <article class="detail-item" id="tech">
-          <h3>💻 Rosin Tech</h3>
-          <p>
-            Un espace consacré à l'informatique,
-            au développement, aux réseaux et aux
-            compétences technologiques.
-          </p>
-          <span class="status">Développement progressif</span>
-        </article>
+        <div class="services-grid">
 
-        <article class="detail-item" id="creative">
-          <h3>🎨 Rosin Creative</h3>
-          <p>
-            Un espace dédié à la conception visuelle,
-            aux créations graphiques et à la communication
-            numérique.
-          </p>
-          <span class="status">Développement progressif</span>
-        </article>
+          <article class="service-card">
+            <div class="service-icon">📄</div>
+            <h3>CV professionnels</h3>
+            <p>Conception et mise en page de CV personnalisés.</p>
+            <span class="service-price">Tarif sur demande</span>
+            <a href="#contact" class="btn btn-outline-dark">Demander un devis</a>
+          </article>
 
-        <article class="detail-item" id="ai">
-          <h3>🤖 Rosin AI</h3>
-          <p>
-            Un espace d'assistance intelligente pour
-            apprendre, rédiger, comprendre et explorer
-            les possibilités de l'intelligence artificielle.
-          </p>
-          <span class="status">Développement progressif</span>
-        </article>
+          <article class="service-card">
+            <div class="service-icon">✉️</div>
+            <h3>Documents administratifs</h3>
+            <p>Lettres, demandes, dossiers et mise en forme.</p>
+            <span class="service-price">Tarif sur demande</span>
+            <a href="#contact" class="btn btn-outline-dark">Demander un devis</a>
+          </article>
 
-        <article class="detail-item" id="quiz">
-          <h3>📝 Quiz & Examens</h3>
-          <p>
-            Des tests, exercices et évaluations pour
-            s'entraîner, vérifier ses connaissances
-            et suivre ses progrès.
-          </p>
-          <span class="status">Développement progressif</span>
-        </article>
+          <article class="service-card">
+            <div class="service-icon">🎨</div>
+            <h3>Design graphique</h3>
+            <p>Logos, flyers, affiches et supports visuels.</p>
+            <span class="service-price">Tarif sur demande</span>
+            <a href="#contact" class="btn btn-outline-dark">Demander un devis</a>
+          </article>
 
-        <article class="detail-item" id="services">
-          <h3>🌐 Services numériques</h3>
+          <article class="service-card">
+            <div class="service-icon">🌍</div>
+            <h3>Création de sites web</h3>
+            <p>Conception de pages web et de sites vitrines.</p>
+            <span class="service-price">Tarif sur demande</span>
+            <a href="#contact" class="btn btn-outline-dark">Demander un devis</a>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- RÉALISATIONS -->
+    <section class="portfolio section-padding" id="realisations">
+      <div class="container">
+
+        <div class="section-heading">
+          <span class="eyebrow">NOTRE UNIVERS CRÉATIF</span>
+          <h2>Les idées deviennent <span>des réalisations.</span></h2>
           <p>
-            Des prestations numériques : CV,
-            documents professionnels, conception
-            de sites web et créations personnalisées.
+            Découvrez prochainement une sélection de nos créations
+            et de nos projets numériques.
           </p>
-          <span class="status">Développement progressif</span>
-        </article>
+        </div>
+
+        <div class="portfolio-grid">
+          <div class="portfolio-placeholder">
+            <span>🎨</span>
+            <strong>Design graphique</strong>
+          </div>
+
+          <div class="portfolio-placeholder">
+            <span>💻</span>
+            <strong>Projets web</strong>
+          </div>
+
+          <div class="portfolio-placeholder">
+            <span>📱</span>
+            <strong>Visuels digitaux</strong>
+          </div>
+        </div>
 
       </div>
     </section>
 
+
     <!-- CONTACT -->
-    <section class="contact-section" id="contact">
+    <section class="contact section-padding" id="contact">
+      <div class="container contact-grid">
 
-      <h2>Restons en contact</h2>
+        <div class="contact-text">
+          <span class="eyebrow">ENTRONS EN CONTACT</span>
+          <h2>Votre prochain projet <span>commence ici.</span></h2>
+          <p>
+            Une question, une demande de service ou un projet à réaliser ?
+            Contactez l'équipe ROSIN DIGITAL HUB.
+          </p>
 
-      <p>
-        Une question, un projet ou besoin d'informations
-        sur ROSIN DIGITAL HUB ?
-        Contactez-nous directement.
-      </p>
+          <div class="contact-item">
+            <strong>WhatsApp — Rosin</strong>
+            <a href="https://wa.me/237695374966" target="_blank" rel="noopener">
+              +237 695 374 966
+            </a>
+          </div>
 
-      <div class="contact-buttons">
+          <div class="contact-item">
+            <strong>WhatsApp — Contact secondaire</strong>
+            <a href="https://wa.me/237676803206" target="_blank" rel="noopener">
+              +237 676 803 206
+            </a>
+          </div>
+        </div>
 
-        <a
-          class="btn btn-whatsapp"
-          href="https://wa.me/237695374966"
-          target="_blank"
-          rel="noopener noreferrer">
-          WhatsApp : 695 37 49 66
-        </a>
+        <div class="contact-panel">
+          <h3>Parlons de votre projet</h3>
+          <p>Choisissez une catégorie pour préparer votre demande.</p>
 
-        <a
-          class="btn btn-gold"
-          href="https://wa.me/237676803206"
-          target="_blank"
-          rel="noopener noreferrer">
-          WhatsApp : 676 80 32 06
-        </a>
+          <a class="btn btn-primary btn-full"
+             href="https://wa.me/237695374966?text=Bonjour%20ROSIN%20DIGITAL%20HUB%2C%20je%20souhaite%20avoir%20des%20informations."
+             target="_blank" rel="noopener">
+            Nous écrire sur WhatsApp
+          </a>
+        </div>
 
       </div>
-
     </section>
 
   </main>
 
+
   <!-- PIED DE PAGE -->
-  <footer>
+  <footer class="footer">
+    <div class="container footer-content">
 
-    <strong>ROSIN DIGITAL HUB</strong>
+      <a href="#accueil" class="logo footer-logo">
+        <span class="logo-mark">R</span>
+        <span>ROSIN <strong>DIGITAL HUB</strong></span>
+      </a>
 
-    <p>
-      Apprendre • Créer • Innover
-    </p>
+      <p>
+        Apprendre. Créer. Innover.
+      </p>
 
-    <p>
-      Une plateforme numérique créée par Rosin.
-    </p>
+      <div class="footer-links">
+        <a href="#accueil">Accueil</a>
+        <a href="#espaces">Nos espaces</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+      </div>
 
-    <p>
-      Douala, Cameroun
-    </p>
+      <p class="copyright">
+        © <span id="currentYear">2026</span> ROSIN DIGITAL HUB.
+        Tous droits réservés.
+      </p>
 
-    <p>
-      © <span id="year">2026</span> ROSIN DIGITAL HUB.
-      Tous droits réservés.
-    </p>
-
+    </div>
   </footer>
 
-  <script>
-    // Menu mobile
-    const menuToggle = document.getElementById("menuToggle");
-    const navLinks = document.getElementById("navLinks");
 
-    menuToggle.addEventListener("click", function () {
-      const isOpen = navLinks.classList.toggle("active");
-
-      menuToggle.setAttribute("aria-expanded", isOpen);
-      menuToggle.textContent = isOpen ? "✕ Fermer" : "☰ Menu";
-    });
-
-    // Fermer le menu après avoir choisi une rubrique
-    document.querySelectorAll(".nav-links a").forEach(function (link) {
-      link.addEventListener("click", function () {
-        navLinks.classList.remove("active");
-        menuToggle.setAttribute("aria-expanded", "false");
-        menuToggle.textContent = "☰ Menu";
-      });
-    });
-
-    // Année automatique
-    document.getElementById("year").textContent =
-      new Date().getFullYear();
-  </script>
+  <script src="script.js"></script>
 
 </body>
-        </html>
+  </html>
   
